@@ -35,30 +35,29 @@ The system provides a simple menu-driven interface for managing intercity bus re
 - C++ Compiler (GCC/G++)
 - Visual Studio Code or any C++ IDE
 - Windows, Linux, or macOS
-- 
+
 ## ▶️ How to Run
 ### 1. Clone the Repository
 ```bash
-git clone (https://github.com/mubashirheree/SmartBus-Booking-System-C-.git)
-```
+git clone https://github.com/mubashirheree/SmartBus-Booking-System-C-.git
+
 ### 2. Open the Project Folder
 Open the cloned project folder in Visual Studio Code.
 ### 3. Open the Source File
 Open `pf.cpp` in Visual Studio Code.
 ### 4. Compile the Program
 Open the integrated terminal in VS Code (`Ctrl + ``) and run:
-```bash
+bash
 g++ pf.cpp -o smartbus
-```
+
 ### 5. Run the Program
 **On Windows:**
-```bash
+bash
 smartbus.exe
-```
+
 **On Linux/macOS:**
-```bash
+bash
 ./smartbus
-```
 ## 🔑 Demo Login Credentials
 | Field | Credentials |
 | Username | admin123 |
@@ -93,5 +92,4 @@ Software Engineering Student
 **Air University – Kamra Campus**
 **Project:** Programming Fundamentals (1st Semester)
 
----
 ⭐ If you find this project useful, consider giving the repository a star!
