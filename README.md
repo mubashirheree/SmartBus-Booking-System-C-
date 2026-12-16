@@ -39,7 +39,7 @@ The system provides a simple menu-driven interface for managing intercity bus re
 ## ▶️ How to Run
 ### 1. Clone the Repository
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone (https://github.com/mubashirheree/SmartBus-Booking-System-C-.git)
 ```
 ### 2. Open the Project Folder
 Open the cloned project folder in Visual Studio Code.
